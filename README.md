@@ -2,7 +2,7 @@
 
 YouTube agent skill for Muse — 14 skill otonom (yt-auto + yt-audit + 12 yt-*). Repo privat Rayliziie.
 
-Adaptasi untuk Muse dari [pedrambuilds/youtube-agent-skill](https://github.com/pedrambuilds/youtube-agent-skill) (MIT, watermark/atribusi asli dipertahankan di LICENSE).
+Adaptasi untuk Muse dari [pedrambuilds/youtube-agent-skill](https://github.com/pedrambuilds/youtube-agent-skill) (asal MIT, pemberitahuan aslinya di LICENSE; bagian Rayliziie Group di LICENSE-RAYLIZIIE.md).
 
 Empat belas skill Muse (12 yt-* + yt-auto orkestrator + yt-audit) buat menjalankan channel YouTube bareng kamu: naskah video utuh, sepuluh judul dari tiga puluh formula, tiga thumbnail buat dites, video panjang jadi lima Shorts, draft balasan komentar, deskripsi + chapter + tag, hook, humanizer, ide dari outlier, retensi penonton, statistik mingguan, dan rencana upload.
 
